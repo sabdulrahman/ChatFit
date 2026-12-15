@@ -42,13 +42,14 @@ By default, the API runs on:
 📍 `http://localhost:8000`
 
 ### **3️⃣ Frontend Setup (React)**
-> **Requirements**: Node.js 16+
+> **Requirements**: Node.js 20.19+ or 22.12+
 
 ```sh
 cd frontend
 npm install
-npm run dev  # If using Vite
-npm start    # If using Create React App
+npm run dev     # start the Vite dev server
+npm run build   # production build into frontend/build
+npm test        # run tests with Vitest
 ```
 
 By default, the frontend runs on:  
